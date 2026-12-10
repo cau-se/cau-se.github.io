@@ -38,9 +38,6 @@ topics:
   - title: Debugger-integrierte Erfassung und Visualisierung von Laufzeittraces in ExplorViz
     image: explorviz-logo-white.png
     contact: "[Lukas Damerau](https://www.uni-kiel.de/de/person/damerau-lukas-70113)"
-  - title: Visualization of Software Test Results in ExplorViz
-    image: explorviz-logo-white.png
-    contact: "[Malte Hansen](https://www.uni-kiel.de/de/person/hansen-malte-55509)"
   - title: Linux Kernel Dependency Visualization in ExplorViz
     image: explorviz-logo-white.png
     contact: "[Malte Hansen](https://www.uni-kiel.de/de/person/hansen-malte-55509)"
