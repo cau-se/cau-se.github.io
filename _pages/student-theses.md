@@ -57,18 +57,18 @@ topics:
 
 <hr>
 
-Useful Hints (mostly in German):
+<h6>Useful Resources and Hints:</h6>
+
+- [Our wiki with guidelines for proposals and student theses](https://git.se.informatik.uni-kiel.de/se/templates/-/wikis/home)
 
 - [Notes On Writing Effective Empirical Software Engineering Papers](https://dl.acm.org/doi/10.1145/3743095.3743100)
 
-- [Hinweise für das wissenschaftliche Schreiben](/assets/pdf/Wissenschaftliches-Schreiben.pdf)
+- [Example proposals](https://git.se.informatik.uni-kiel.de/se/templates/-/tree/main/student-thesis)
 
-- [Vorgehen und Hinweise für Abschlussarbeiten](/assets/pdf/Hinweise-und-Vorgehen-für-Abschlussarbeiten.pdf)
+- [Latex template (German and English) for proposals and student theses](https://git.se.informatik.uni-kiel.de/se/templates/-/tree/main/student-thesis/template)
 
-- [Latex-Vorlage (deutsch und englisch) für Proposals, Abschlussarbeiten und Präsentationen](https://git.se.informatik.uni-kiel.de/se/templates/tree/master/Abschlussarbeit)
+- [LaTeX template for KCSS, the Kiel Computer Science Series](https://git.informatik.uni-kiel.de/kcss/kcss-style)
 
-- [LaTeX Template for KCSS, the Kiel Computer Science Series](https://git.informatik.uni-kiel.de/kcss/kcss-style)
+The list of topics above is not exhaustive. For additional topics or for proposing your own topic, please contact the respective [staff members](/team/) directly.
 
-Die obige Liste an Themen ist nicht erschöpfend. Für weitere Themen oder eigene Vorschläge wendet euch bitte direkt an die jeweiligen [Mitarbeiter](/team/).
-
-Ferner bieten wir in regelmäßigen Abständen ein Bachelorabschlussprojekt an, bei denen dann gemeinsam mit anderen Studierenden ein größeres Thema bearbeitet wird.
+We also offer a bachelor’s thesis project at regular intervals, in which you will work on a larger topic together with other students.
